@@ -53,7 +53,7 @@ npm install
 npm run build            # output in dist/
 ```
 
-`npm run dev` runs it locally. `npm run icons` regenerates the app icons.
+`npm run dev` runs it locally. `npm run icons` regenerates the app icons from the coin artwork (needs Python with Pillow).
 
 ### 4. Host it
 
